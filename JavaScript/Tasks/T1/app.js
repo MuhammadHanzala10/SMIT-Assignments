@@ -1,4 +1,3 @@
-var flag = false;
 var again = true;
 
 while (again == true)
@@ -8,30 +7,28 @@ while (again == true)
     {
         again = false;
     }
+    
     else if (again == true)
     {
-        var answer = Math.floor(Math.random()*100) + 1;
-        console.log(answer);
+        const answer = Math.floor(Math.random()*100) + 1;
 
-        for (let i = 0; i < 20 && flag == false; i++)
+        for (let i = 0; i < 20; i++)
         {
-            let userAnswer = +prompt("Attempt number " + (i+1) + ". Enter the number: ");
-            if (userAnswer == answer)
+            let guess = +prompt("Attempt number " + (i+1) + ". Enter the number: ");
+            switch (true)
             {
-                alert("Correct answer!");
-                flag = true;
-            }
-            else if (userAnswer < answer)
-            {
-                alert("Incorrect answer, The correct answer is higher.");
-            }
-            else if (userAnswer > answer)
-            {
-                alert("Incorrect answer, The correct answer is lower.");
-            }
-            else
-            {
-                alert("Invalid input, Please enter a number.");
+                case guess === answer:
+                    alert("Correct answer!");
+                    flag = true;
+                    break;
+                case guess < answer:
+                    alert("Incorrect answer, The correct answer is higher.");
+                    continue;
+                case guess > answer:
+                    alert("Incorrect answer, The correct answer is lower.");
+                    continue;
+                default:
+                    alert("Invalid input, Please enter a number.");
             }
         }
     }
