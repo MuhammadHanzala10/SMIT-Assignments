@@ -69,7 +69,24 @@ console.log(arr.join(" "));
 
 // Q13
 let devices = ["Keyboard", "Mouse", "Printer", "Monitor"];
+
 for (let i = 0; i < devices.length; i++)
 {
     console.log("Out: " + devices[i]);
 }
+
+// Q14
+let devices2 = ["Keyboard", "Mouse", "Printer", "Monitor"];
+for (let i = devices2.length - 1; i >= 0; i--)
+{
+    console.log("Out: " + devices2[i]);
+}
+
+// Q15
+let phoneManufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+document.write("<select>");
+for (let i = 0; i < phoneManufacturers.length; i++)
+{
+    document.write("<option>" + phoneManufacturers[i] + "</option>");
+}
+document.write("</select>");
