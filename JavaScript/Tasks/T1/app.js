@@ -15,6 +15,7 @@ while (again == true)
         for (let i = 0; i < 20; i++)
         {
             let guess = +prompt("Attempt number " + (i+1) + ". Enter the number: ");
+            
             switch (true)
             {
                 case guess === answer:
