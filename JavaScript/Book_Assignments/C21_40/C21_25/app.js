@@ -33,3 +33,22 @@ let message = "Ali and Sami are best friends. They play cricket and football tog
 console.log(message.replace(/and/g, "&"));
 
 // Q9
+let myValue = "472";
+console.log("Value: " + myValue);
+console.log("Type: " + typeof myValue);
+console.log("Value: " + parseInt(myValue));
+console.log("Type: " + typeof parseInt(myValue));
+
+// Q10
+let inputString = prompt("Enter a string: ");
+console.log("User input: " + inputString);
+console.log("Upper case: " + inputString.toUpperCase());
+
+// Q11
+let inputString2 = prompt("Enter another string: ");
+console.log("User input: " + inputString2);
+console.log("Title case: " + inputString2.charAt(0).toUpperCase() + inputString2.slice(1));
+
+// Q12
+var num = 35.36;
+console.log("Number: " + num.toString().replace(".", ""));
