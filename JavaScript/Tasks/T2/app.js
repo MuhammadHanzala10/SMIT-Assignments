@@ -73,11 +73,16 @@
 
 // // Q7
 // let numArray = [10, 25, 30, 45, 50, 65, 70];
+// let sum = 0;
+
 // for (let i = 0; i < numArray.length; i++) {
 //     if(numArray[i] > 30){
 //         console.log(numArray[i]);
 //     }
+//     sum = sum + numArray[i];
 // }
+// console.log("The sum is: " + sum);
+// console.log("The average is: " + (sum/(numArray.length)));
 
 // // Q8
 // let myString = "javascript";
