@@ -30,3 +30,24 @@ let randomNumber = Math.floor(Math.random() * 100) + 1;
 console.log("random number between 1 and 100: ", randomNumber);
 
 // Q7
+let userWeight = prompt("Enter your weight in kilograms: ");
+
+switch (userWeight.indexOf('k'))
+{
+    case -1:
+        console.log("The weight of user is " + userWeight + " kilograms");
+        break;
+    default:
+        console.log("The weight of the user is " + userWeight.slice(0, userWeight.indexOf('k')) + " kilograms");
+        break;
+}
+
+// Q8
+let randNumber = Math.floor(Math.random() * 10) + 1;
+let guess = +prompt("Enter a number between 1 and 10")
+
+if (randNumber == guess){
+    console.log("Congratulations, you guessed correctly.");
+} else {
+    console.log("You guessed incorrectly.")
+}
